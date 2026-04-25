@@ -32,3 +32,7 @@ Thumbs.db
 
 # Internal planning docs
 PLAN.md
+
+# Firebase
+.firebase/
+frontend/.firebase/

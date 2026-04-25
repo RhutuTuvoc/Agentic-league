@@ -287,17 +287,6 @@ Adaptation Agent ──► advance | net_practice decision
       ├── advance ──────────────► Unlock next node
       └── net_practice ─────────► Generate remedial lesson node
 ```
-
----
-
-## Why This Wins
-
-1. **Deeply on-theme** — The entire UX metaphor is IPL/cricket, not just a skin.
-2. **Multi-agent** — 4 distinct agents with different roles (map, teach, quiz, adapt), all coordinated.
-3. **Genuinely adaptive** — The AI changes the learning path based on performance, not just gating content.
-4. **Analogy-first learning** — Scientifically proven to improve retention, especially for abstract topics.
-5. **Universal** — Works for any topic, not just tech — try "Cooking", "Finance", "Quantum Physics".
-
 ---
 
 ## Team
