@@ -1,0 +1,31 @@
+# Git
+.git
+.gitignore
+
+# Frontend (not needed for backend container)
+frontend/
+node_modules/
+
+# Python local envs
+backend/venv/
+backend/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Environment variables
+.env
+backend/.env
+
+# MacOS
+.DS_Store
+
+# Docker
+Dockerfile
+docker-compose.yml
+render.yaml
